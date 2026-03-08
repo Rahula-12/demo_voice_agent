@@ -1,0 +1,13 @@
+google-agent-development-kit
+streamlit
+streamlit-webrtc
+playwright
+asyncio
+websockets
+pyaudio
+pyautogui
+pyobjc; sys_platform == 'darwin'
+Pillow
+opencv-python
+numpy
+python-dotenv
